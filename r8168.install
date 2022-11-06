@@ -1,5 +1,5 @@
 rebuild_module_dependencies() {
-    EXTRAMODULES=extramodules-5.19-rt-MANJARO
+    EXTRAMODULES=extramodules-6.0-rt-MANJARO
     depmod $(cat /usr/lib/modules/$EXTRAMODULES/version)
 }
 
